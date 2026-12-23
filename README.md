@@ -2,6 +2,26 @@
 
 **Gamifying AI agents & software.**
 
+## Org logos
+
+The two GitHub orgs have their own marks: floating screens, in ink and white. They live in `orgs/`, apart from the badge kit below.
+
+| Org | Mark | Means |
+|---|---|---|
+| [codeonym-oss](https://github.com/codeonym-oss) | Three floating terminals, the front one typing `C_` | Projects open to everyone, and a name written in code |
+| [codeonym-org](https://github.com/codeonym-org) | A roof, a front screen and a floor that read as a C | Separate layers that make one system |
+
+- **Colors:** ink `#141416` and paper `#fafafa`. The greys in between only show depth.
+- **Type:** Geist Medium, converted to paths ([OFL](orgs/source/fonts/LICENSE-Geist.txt)).
+- **Files:** `orgs/svg` has the masters and `orgs/export` the PNGs. Each org has `avatar`, `favicon`, `banner`, `mark` and `logo` (mark and name).
+- Use `on-dark` on dark backgrounds and `on-light` on light ones. Below 48 px, use `favicon`.
+- `codeonym-banner` is the banner for the personal profile.
+
+```bash
+pip install shapely fonttools brotli cairosvg
+python orgs/source/build_orgs.py
+```
+
 ## The mark
 
 The badge spells out what I do, from the outside in:
